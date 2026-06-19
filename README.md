@@ -25,4 +25,4 @@ time_budget, so its F1 varies run to run (0.18-0.33); this does not affect the h
 
 ## Inputs
 
-- `municipal_service_diagnostics.db` (SQLite, 5 tables) next to the notebook. No CSVs.
+- `municipal_service_diagnostics.db` (SQLite, 5 tables). No CSVs.
